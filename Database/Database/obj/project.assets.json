@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\kiet3\\Downloads\\project\\Database\\Database\\Database.csproj",
+      "projectUniqueName": "C:\\Users\\kiet3\\Downloads\\project\\test-with-git\\Database\\Database\\Database.csproj",
       "projectName": "Database",
-      "projectPath": "C:\\Users\\kiet3\\Downloads\\project\\Database\\Database\\Database.csproj",
+      "projectPath": "C:\\Users\\kiet3\\Downloads\\project\\test-with-git\\Database\\Database\\Database.csproj",
       "packagesPath": "C:\\Users\\kiet3\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kiet3\\Downloads\\project\\Database\\Database\\obj\\",
+      "outputPath": "C:\\Users\\kiet3\\Downloads\\project\\test-with-git\\Database\\Database\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\kiet3\\AppData\\Roaming\\NuGet\\NuGet.Config",

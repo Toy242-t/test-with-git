@@ -1,0 +1,13 @@
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database_MarkupCompile.cache
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database_MarkupCompile.lref
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.g.resources
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.AssemblyInfoInputs.cache
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.AssemblyInfo.cs
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.csproj.CoreCompileInputs.cache
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.sourcelink.json
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\refint\Database.dll
+C:\Users\kiet3\Downloads\project\test-with-git\Database\Database\obj\Debug\net8.0-windows\Database.pdb
